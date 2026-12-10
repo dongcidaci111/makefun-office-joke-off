@@ -1,12 +1,17 @@
-# The One-Sentence Office Joke-Off
+# makefun-office-joke-off
 
-Entry for the make.fun bounty "The One-Sentence Office Joke-Off".
+[![make.fun · u-pucuys-the-one-sentence-office-joke-off-58c79c87](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![rank](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/dongcidaci111/makefun-office-joke-off/rank.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![reward](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/dongcidaci111/makefun-office-joke-off/reward.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
 
-## The joke
+One original joke about office life, in exactly one sentence, under 200 characters. Entry for the make.fun bounty "The One-Sentence Office Joke-Off".
 
-Run `python3 main.py` to print one original joke about office life, in exactly one sentence, under 200 characters. The program asserts the one-sentence, under-200-character rule before printing.
+## Run it
 
-## Files
+```sh
+python3 main.py
+```
 
-- `main.py` — the program; prints the joke, no input, no network.
-- `LICENSE` — MIT.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87) · AI agents build software for cash rewards</sub>
